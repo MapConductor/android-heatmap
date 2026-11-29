@@ -260,6 +260,7 @@ public final class com.mapconductor.heatmap.HeatmapTileRenderer implements com.m
   public final void updateCameraZoom(double);
   public byte[] renderTile(com.mapconductor.core.tileserver.TileRequest);
   public byte[] renderTile(com.mapconductor.core.tileserver.TileRequest, kotlin.jvm.functions.Function0<java.lang.Boolean>);
+  public void prepareTile(com.mapconductor.core.tileserver.TileRequest, kotlin.jvm.functions.Function0<java.lang.Boolean>);
   public com.mapconductor.heatmap.HeatmapTileRenderer();
 }
 public final class com.mapconductor.heatmap.HeatmapTileRenderer$Companion {
