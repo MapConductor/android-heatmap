@@ -91,8 +91,8 @@ public final class com.mapconductor.heatmap.HeatmapKernel {
 public final class com.mapconductor.heatmap.HeatmapKernel$Companion {
 }
 public final class com.mapconductor.heatmap.HeatmapOverlayKt {
-  public static final void HeatmapOverlay(com.mapconductor.compose.MapViewScope, com.mapconductor.heatmap.HeatmapOverlayState, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int);
-  public static final void HeatmapOverlay(com.mapconductor.compose.MapViewScope, int, double, com.mapconductor.heatmap.HeatmapGradient, java.lang.Double, kotlin.jvm.functions.Function1<? super com.mapconductor.heatmap.HeatmapPointState, java.lang.Double>, int, boolean, boolean, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+  public static final void HeatmapOverlay(com.mapconductor.core.map.MapViewScope, com.mapconductor.heatmap.HeatmapOverlayState, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int);
+  public static final void HeatmapOverlay(com.mapconductor.core.map.MapViewScope, int, double, com.mapconductor.heatmap.HeatmapGradient, java.lang.Double, kotlin.jvm.functions.Function1<? super com.mapconductor.heatmap.HeatmapPointState, java.lang.Double>, int, boolean, boolean, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
 }
 public final class com.mapconductor.heatmap.HeatmapOverlayState {
   public com.mapconductor.heatmap.HeatmapOverlayState(int, double, com.mapconductor.heatmap.HeatmapGradient, java.lang.Double, kotlin.jvm.functions.Function1<? super com.mapconductor.heatmap.HeatmapPointState, java.lang.Double>);
@@ -161,9 +161,9 @@ public final class com.mapconductor.heatmap.HeatmapPoint implements java.io.Seri
 }
 public final class com.mapconductor.heatmap.HeatmapPointComposeKt {
   public static final androidx.compose.runtime.ProvidableCompositionLocal<com.mapconductor.core.OverlayCollectorInterface<com.mapconductor.heatmap.HeatmapPointState>> getLocalHeatmapPointCollector();
-  public static final void HeatmapPoint(com.mapconductor.compose.MapViewScope, com.mapconductor.heatmap.HeatmapPointState, androidx.compose.runtime.Composer, int);
-  public static final void HeatmapPoint(com.mapconductor.compose.MapViewScope, com.mapconductor.core.features.GeoPointInterface, double, java.lang.String, java.io.Serializable, androidx.compose.runtime.Composer, int, int);
-  public static final void HeatmapPoints(com.mapconductor.compose.MapViewScope, java.util.List<com.mapconductor.heatmap.HeatmapPointState>, androidx.compose.runtime.Composer, int);
+  public static final void HeatmapPoint(com.mapconductor.core.map.MapViewScope, com.mapconductor.heatmap.HeatmapPointState, androidx.compose.runtime.Composer, int);
+  public static final void HeatmapPoint(com.mapconductor.core.map.MapViewScope, com.mapconductor.core.features.GeoPointInterface, double, java.lang.String, java.io.Serializable, androidx.compose.runtime.Composer, int, int);
+  public static final void HeatmapPoints(com.mapconductor.core.map.MapViewScope, java.util.List<com.mapconductor.heatmap.HeatmapPointState>, androidx.compose.runtime.Composer, int);
 }
 public final class com.mapconductor.heatmap.HeatmapPointFingerPrint {
   public com.mapconductor.heatmap.HeatmapPointFingerPrint(int, int, int, int);
